@@ -1,0 +1,11 @@
+                                    Maksymalny udzial brakow danych (train vs valid)
+
+  Obs  PERIOD  MAX_VAR1_TRAIN  MAX_VAR2_TRAIN  MAX_VAR3_TRAIN  MAX_VAR1_VALID  MAX_VAR2_VALID  MAX_VAR3_VALID
+    1  Max                  .               .               .               .               .               .
+
+                                      Braki w zmiennych po czasie (train vs valid)
+
+  Obs  PERIOD  TRAIN_VAR3  VALID_VAR3
+    1  201901      20.00%      33.33%
+    2  201902      40.00%      33.33%
+    3  201903      40.00%      33.33%

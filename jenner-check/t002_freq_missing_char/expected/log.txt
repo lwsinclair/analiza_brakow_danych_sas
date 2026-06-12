@@ -1,0 +1,39 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.train
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote work.train (15 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.valid
+
+NOTE: Processing inline DATALINES (9 lines)
+
+NOTE: Read 9 rows from DATALINES.
+NOTE: Wrote work.valid (9 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT $missing_char defined (2 ranges).
+NOTE: Option TITLE changed to Missing_char_train.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_app_char_job_code.spec.json
+NOTE: ODS plot written: freq_app_char_marital_status.spec.json
+NOTE: ODS plot written: freq_app_char_home_status.spec.json
+NOTE: ODS plot written: freq_app_char_cars.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE changed to Missing_char_valid.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_app_char_job_code.spec.json
+NOTE: ODS plot written: freq_app_char_marital_status.spec.json
+NOTE: ODS plot written: freq_app_char_home_status.spec.json
+NOTE: ODS plot written: freq_app_char_cars.spec.json
+NOTE: PROC FREQ statement used.

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-12T14:20:00Z",
+  "_captured_run_id": "r_019ebc2a586d7532a99a72f2a8b9f4ce",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT $missing_char defined",
+    "NOTE: PROC FREQ",
+    "NOTE: PROC FREQ statement used"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

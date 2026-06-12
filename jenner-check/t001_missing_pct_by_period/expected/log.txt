@@ -1,0 +1,47 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.train
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote work.train (15 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.valid
+
+NOTE: Processing inline DATALINES (9 lines)
+
+NOTE: Read 9 rows from DATALINES.
+NOTE: Wrote work.valid (9 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=work.train
+
+NOTE: PROC CONTENTS: OUT=opis_zmiennych_train created with 2 variables
+NOTE: PROC CONTENTS: data=work.train obs=15 vars=2 (NOPRINT)
+NOTE: PROC SQL
+
+NOTE: Table opis_zmiennych_train_num created.
+NOTE: PROC SQL statement used.
+NOTE: PROC UNIVARIATE
+NOTE: Output dataset zmienna_analiza has 3 observations and 3 variables.
+NOTE: DATA zmienna_analiza
+
+
+NOTE: Read 3 rows from zmienna_analiza.
+NOTE: Wrote zmienna_analiza (3 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL
+
+NOTE: Table zmienna_analiza2 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=zmienna_analiza2
+
+NOTE: PROC PRINT completed: 3 observations printed, 2 variables

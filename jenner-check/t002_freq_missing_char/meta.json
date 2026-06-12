@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_freq_missing_char",
+  "source_file": "Projekt_Zadanie_1.sas",
+  "source_blob_sha": "1e03cd5a6e2e0e2d7a2c9e1b4f8c3d7e9a1b2c3d",
+  "source_commit": "1e03cd5a6e2e0e2d7a2c9e1b4f8c3d7e9a1b2c3d",
+  "tier": "real_data",
+  "notes": "PROC FORMAT + PROC FREQ missing-data section from Projekt_Zadanie_1.sas. Substitutes hardcoded libname with inline DATALINES for 4 character columns (app_char_job_code, app_char_marital_status, app_char_home_status, app_char_cars). Uses MISSING and NOCUM options. Custom $missing_char format. Tests ODS plot generation."
+}

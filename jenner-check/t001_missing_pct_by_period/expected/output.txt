@@ -1,0 +1,6 @@
+                            Procentowy udzial brakow danych w zmiennej act_state_1_CMax_Days
+
+  Obs  PERIOD  ACT_STATE_1_CMAX_DAYS
+    1  201901                 40.00%
+    2  201902                 40.00%
+    3  201903                 20.00%

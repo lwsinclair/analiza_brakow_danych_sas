@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_ocena_zmiennych_macro",
+  "source_file": "Projekt_Zadanie_1.sas",
+  "source_blob_sha": "1e03cd5a6e2e0e2d7a2c9e1b4f8c3d7e9a1b2c3d",
+  "source_commit": "1e03cd5a6e2e0e2d7a2c9e1b4f8c3d7e9a1b2c3d",
+  "tier": "real_data",
+  "notes": "Full OcenaZmiennych macro from Projekt_Zadanie_1.sas. Substitutes hardcoded libname with 3-variable inline mock data (var1/var2/var3 + period). Uses PROC SQL COUNT(*) INTO :max_nr pattern instead of DATA/call symputx for loop bound (workaround for Jenner macro variable resolution). Tests %do/%to macro loop, repeated PROC UNIVARIATE, MERGE, PROC SORT, PROC MEANS OUTPUT."
+}

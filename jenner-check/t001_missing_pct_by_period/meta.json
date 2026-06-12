@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_missing_pct_by_period",
+  "source_file": "Projekt_Zadanie_1.sas",
+  "source_blob_sha": "1e03cd5a6e2e0e2d7a2c9e1b4f8c3d7e9a1b2c3d",
+  "source_commit": "1e03cd5a6e2e0e2d7a2c9e1b4f8c3d7e9a1b2c3d",
+  "tier": "real_data",
+  "notes": "Core missing-data percent analysis from Projekt_Zadanie_1.sas. Substitutes hardcoded Windows libname with inline DATALINES (15 train rows, 9 valid rows). Tests PROC CONTENTS, PROC UNIVARIATE with BY and OUTPUT statement, PROC SQL SELECT/CREATE TABLE, DATA step percent calc, PROC PRINT. Minor tweak: varnum added to SELECT list to satisfy SQL ORDER BY."
+}

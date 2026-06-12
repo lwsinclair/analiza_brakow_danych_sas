@@ -1,0 +1,64 @@
+                                                    Missing_char_train
+
+                                                   The FREQ Procedure
+
+app_char_job_code    Frequency    Percent
+------------------------------------------
+.                            3     20.00
+analyst                      3     20.00
+engineer                     3     20.00
+manager                      3     20.00
+teacher                      3     20.00
+
+app_char_marital_status    Frequency    Percent
+------------------------------------------------
+.                                  4     26.67
+divorced                           2     13.33
+married                            6     40.00
+single                             3     20.00
+
+app_char_home_status    Frequency    Percent
+---------------------------------------------
+.                               3     20.00
+owner                           6     40.00
+renter                          3     20.00
+tenant                          3     20.00
+
+app_char_cars    Frequency    Percent
+--------------------------------------
+.                        3     20.00
+none                     2     13.33
+one                      5     33.33
+two                      5     33.33
+                                                   Missing_char_valid
+
+                                                   The FREQ Procedure
+
+app_char_job_code    Frequency    Percent
+------------------------------------------
+.                            3     33.33
+analyst                      2     22.22
+engineer                     2     22.22
+manager                      1     11.11
+teacher                      1     11.11
+
+app_char_marital_status    Frequency    Percent
+------------------------------------------------
+.                                  3     33.33
+divorced                           1     11.11
+married                            3     33.33
+single                             2     22.22
+
+app_char_home_status    Frequency    Percent
+---------------------------------------------
+.                               2     22.22
+owner                           4     44.44
+renter                          1     11.11
+tenant                          2     22.22
+
+app_char_cars    Frequency    Percent
+--------------------------------------
+.                        1     11.11
+none                     2     22.22
+one                      3     33.33
+two                      3     33.33
